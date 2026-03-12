@@ -1,1 +1,39 @@
-/* Add styles here */
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  padding: 1rem;
+}
+
+#lecture-content {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #333;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  header, main, footer {
+    padding: 0.5rem;
+  }
+
+  #lecture-content {
+    padding: 1rem;
+  }
+}
